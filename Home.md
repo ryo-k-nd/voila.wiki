@@ -14,3 +14,9 @@ https://docs.google.com/spreadsheets/d/1bkJ_6YXdtcKRUFU7USEVdMtIoSWCtvGw6ZWjeLeq
 
 ## アプリURL
 https://reverent-almeida-73053a.netlify.app/
+
+
+# マニュアル
+## 静的ページの追加方法
+src/pagesの配下にファイルを作成するとそのまま静的なページになる。
+例 src/pages/newsletter.js -> /newsletter ページが生成できる。
